@@ -4,5 +4,5 @@
 ![](https://github.com/pgarridom01/material/blob/master/CapturaInicio.PNG)
 # Contenidos de la Wiki del Pong
 * [Manual de usuario](https://github.com/pgarridom01/Pong/wiki/Manual-de-Usuario)
-* [Manual de instalacion](https://github.com/pgarridom01/Pong/wiki/Instrucciones)
-* [Pagina web del autor](https://github.com/pgarridom01/Pong/wiki/Pagina-Web-Del-Autor)
+* [Instrucciones](https://github.com/pgarridom01/Pong/wiki/Instrucciones)
+* [Pagina web del autor](https://github.com/pgarridom01)
