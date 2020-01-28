@@ -5,4 +5,4 @@
 # Contenidos de la Wiki del Pong
 * [Manual de usuario](https://github.com/pgarridom01/Pong/wiki/Manual-de-Usuario)
 * [Manual de instalacion](https://github.com/pgarridom01/Pong/wiki/Instrucciones)
-* [Pagina web del autor](https://github.com/pgarridom01/Buscaminas-Base-1920-GitHub/wiki/Pagina-web-del-autor)
+* [Pagina web del autor](https://github.com/pgarridom01/Pong/wiki/Pagina-Web-Del-Autor)
